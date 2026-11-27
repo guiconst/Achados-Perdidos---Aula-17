@@ -22,3 +22,6 @@ create policy "editar proprio" on objetos_encontrados
 
 create policy "apagar proprio" on objetos_encontrados
   for delete to authenticated using (auth.uid() = user_id);
+
+-- OPCIONAL (recomendado): data de cadastro para ordenar o mural do mais novo pro mais antigo
+alter table objetos_encontrados add column if not exists created_at timestamptz default now();

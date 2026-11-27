@@ -1,12 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-  --color-tinta: #0f3d3e;
-  --color-tinta-claro: #1c5a5b;
-  --color-papel: #f5f7f4;
-  --color-alerta: #ffc533;
-  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --color-tinta: #0d3b3d;
+  --color-tinta-2: #14565a;
+  --color-fundo: #eef3f2;
+  --color-etiqueta: #ffb703;
+  --color-perigo: #d9363e;
+  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
 }
 
 html, body, #root { height: 100%; }
-body { background: var(--color-papel); color: #17282a; margin: 0; }
+body { margin: 0; background: var(--color-fundo); color: #14282a; -webkit-tap-highlight-color: transparent; }
+input { font-size: 16px; } /* evita zoom no celular */
+
+@keyframes subir { from { transform: translateY(40px); opacity: 0 } to { transform: none; opacity: 1 } }
+.subir { animation: subir .45s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes toast { from { transform: translateY(-12px); opacity: 0 } to { transform: none; opacity: 1 } }
+.toast { animation: toast .25s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .subir, .toast { animation: none; } }
