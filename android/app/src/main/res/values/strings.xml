@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Achados e Perdidos</string>
+    <string name="title_activity_main">Achados e Perdidos</string>
+    <string name="package_name">com.gui.achadosperdidos</string>
+    <string name="custom_url_scheme">com.gui.achadosperdidos</string>
+</resources>

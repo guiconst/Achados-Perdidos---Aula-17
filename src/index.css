@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tinta: #0f3d3e;
+  --color-tinta-claro: #1c5a5b;
+  --color-papel: #f5f7f4;
+  --color-alerta: #ffc533;
+  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+
+html, body, #root { height: 100%; }
+body { background: var(--color-papel); color: #17282a; margin: 0; }
